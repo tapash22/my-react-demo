@@ -21,7 +21,7 @@ export default function DashboardLayout() {
   }, [location.pathname]);
 
   return (
-    <div className="h-screen w-full flex overflow-hidden  ">
+    <div className="h-screen w-full flex overflow-hidden">
       {/* Navbar */}
       <DemoSideBar
         collapsed={collapsed}
@@ -36,7 +36,7 @@ export default function DashboardLayout() {
         {/* main body with routing and animation */}
         <main
           ref={scrollRef}
-          className="flex-1 relative overflow-y-auto overflow-x-hidden scrollbar-thin  min-h-0"
+          className="flex-1 relative overflow-y-auto  scrollbar-thin  min-h-0"
           style={{ scrollBehavior: "smooth" }}
         >
           <Suspense fallback={<Loader />}>
@@ -51,5 +51,3 @@ export default function DashboardLayout() {
     </div>
   );
 }
-
-export type DashboardScrollRef = HTMLDivElement | null;

@@ -1,5 +1,6 @@
-import { ExampleThree } from "./advancestoreuses/ExampleThree";
+// import { ExampleThree } from "./advancestoreuses/ExampleThree";
+import Experience from "../../practice/Experience";
 
 export default function Gallery() {
-  return <ExampleThree />;
+  return <Experience />;
 }
